@@ -1,0 +1,18 @@
+# User-specific configuration files (contain local paths)
+config.json
+delete-folders-config.json
+
+# PowerShell module artifacts
+*.psm1~
+*.psd1~
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
